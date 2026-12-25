@@ -1,0 +1,16 @@
+src/AppLauncher.java
+src/AssemblyLine.java
+src/AssemblyParser.java
+src/BinaryEncoder.java
+src/CodeSuggestionEngine.java
+src/ExecutionCore.java
+src/FlowMapBuilder.java
+src/HelpDialog.java
+src/MemoryUnit.java
+src/PieChartPanel.java
+src/RegisterBank.java
+src/SimulatorWindow.java
+src/StateBackup.java
+src/StepReport.java
+src/SyntaxChecker.java
+src/ThemeManager.java
